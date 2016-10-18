@@ -30,6 +30,15 @@ The version branches will be used by Beaker. They should be created with the fol
  1. Branch from electron/electron's master branch at the corresponding version tag
  2. Merge any outstanding feature branches in beakerbrowser/electron. If the feature branch had to be updated during the merge, those updates should be added to the feature branch. This may require cherry-picking.
 
+## Deployment
+
+To deploy a new version of beakerbrowser/electron, follow these steps:
+
+ 1. Build the Version branch for the target platforms.
+ 2. Zip the compiled builds and upload them to beakerbrowser/electron releases on GitHub. The filenames should mimic the structure used in electron/electron releases.
+ 3. Update the version in beakerbrowser/electron-prebuilt.
+ 4. Build Beaker for the target platforms.
+
 ## Roadmap to removing Electron
 
 Beaker uses electron for two reasons:

@@ -36,8 +36,9 @@ To deploy a new version of beakerbrowser/electron, follow these steps:
 
  1. Build the Version branch for the target platforms.
  2. Zip the compiled builds and upload them to beakerbrowser/electron releases on GitHub. The filenames should mimic the structure used in electron/electron releases.
- 3. Update the version in beakerbrowser/electron-prebuilt.
- 4. Build Beaker for the target platforms.
+ 3. Create SHASUMS256.txt and upload it to beakerbrowser/electron.
+ 4. Update the version in beakerbrowser/electron-prebuilt.
+ 5. Build Beaker for the target platforms.
 
 ## Roadmap to removing Electron
 

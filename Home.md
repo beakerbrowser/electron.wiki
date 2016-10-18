@@ -28,7 +28,7 @@ For every new major/minor/patch release of electron/electron that beaker uses, t
 The version branches will be used by Beaker. They should be created with the following procedure:
 
  1. Branch from electron/electron's master branch at the corresponding version tag
- 2. Merge any outstanding feature branches in beakerbrowser/electron. If the feature branch had to be updated during the merge, those updates should be added to the feature branch.
+ 2. Merge any outstanding feature branches in beakerbrowser/electron. If the feature branch had to be updated during the merge, those updates should be added to the feature branch. This may require cherry-picking.
 
 ## Roadmap to removing Electron
 

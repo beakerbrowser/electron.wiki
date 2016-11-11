@@ -1,3 +1,5 @@
+**UPSTREAMED**
+
 Enables Beaker to register privileged schemes without disabling CSP.
 
 Created to close https://github.com/beakerbrowser/beaker/issues/115.
